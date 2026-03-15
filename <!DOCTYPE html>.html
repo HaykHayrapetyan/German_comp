@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open in Tellonym</title>
+    <script>
+        function openApp() {
+            var profileId = "2"; // Replace with dynamic value if needed
+            var anonUserId = "251e4d68-049d-4deb-a4d9-689af2b2f07e";
+            
+            // Request the backend to handle redirection logic
+            window.location.href = `https://a-hayk.tnym.de/open-new?profileId=${profileId}&anonUserId=${anonUserId}&visitorOS=ios`;
+        }
+    </script>
+</head>
+<body>
+    <h2>Open Tellonym App</h2>
+    <p>If you have the app installed, click below to open it:</p>
+    <button onclick="openApp()">Open in App</button>
+    
+    <p>If nothing happens, <a href="https://apps.apple.com/app/tellonym/id1265133033">install the app</a>.</p>
+</body>
+</html>
